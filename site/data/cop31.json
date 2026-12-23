@@ -3,9 +3,9 @@
  "start": "2026-11-09T00:00:00+03:00",
  "end": "2026-11-21T00:00:00+03:00",
  "summary": {
-  "hours_counted": 72,
-  "avg_intensity": 330.5,
-  "avg_renewable_share": 0.617,
+  "hours_counted": 48,
+  "avg_intensity": 331.0,
+  "avg_renewable_share": 0.614,
   "cleanest": {
    "time": "2026-11-19T22:00:00+03:00",
    "intensity": 293.1
