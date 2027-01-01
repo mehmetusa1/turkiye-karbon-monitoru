@@ -2,11 +2,6 @@
  "is_sample": false,
  "months": [
   {
-   "month": "2026-01",
-   "avg_intensity": 460.0,
-   "avg_renewable_share": 0.374
-  },
-  {
    "month": "2026-02",
    "avg_intensity": 375.7,
    "avg_renewable_share": 0.548
@@ -58,8 +53,13 @@
   },
   {
    "month": "2026-12",
-   "avg_intensity": 349.8,
+   "avg_intensity": 349.9,
    "avg_renewable_share": 0.569
+  },
+  {
+   "month": "2027-01",
+   "avg_intensity": 305.1,
+   "avg_renewable_share": 0.665
   }
  ]
 }

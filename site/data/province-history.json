@@ -1,21 +1,9 @@
 {
  "is_sample": false,
- "updated": "2026-12-31T22:00:00+03:00",
+ "updated": "2027-01-01T03:00:00+03:00",
  "provinces": {
   "Adana": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 528.5,
-     "renewable_share": 0.443,
-     "mix_pct": {
-      "hydro": 21.9,
-      "coal": 55.7,
-      "wind": 12.3,
-      "biomass": 8.9,
-      "solar": 1.3
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 406.3,
@@ -138,7 +126,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 366.9,
+     "avg_intensity": 367.0,
      "renewable_share": 0.622,
      "mix_pct": {
       "hydro": 46.0,
@@ -147,22 +135,22 @@
       "biomass": 6.4,
       "solar": 1.1
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 339.0,
+     "renewable_share": 0.653,
+     "mix_pct": {
+      "hydro": 46.8,
+      "coal": 34.7,
+      "wind": 12.4,
+      "biomass": 6.1
+     }
     }
    ]
   },
   "Adıyaman": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 128.8,
-     "renewable_share": 0.771,
-     "mix_pct": {
-      "hydro": 49.1,
-      "gas": 22.9,
-      "wind": 22.5,
-      "solar": 5.5
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 49.7,
@@ -283,23 +271,21 @@
       "wind": 11.0,
       "solar": 3.6
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 29.5,
+     "renewable_share": 0.984,
+     "mix_pct": {
+      "hydro": 82.5,
+      "gas": 1.6,
+      "wind": 15.9
+     }
     }
    ]
   },
   "Afyon": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 96.6,
-     "renewable_share": 0.932,
-     "mix_pct": {
-      "wind": 37.6,
-      "geothermal": 32.3,
-      "biomass": 19.7,
-      "gas": 6.8,
-      "solar": 3.6
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 82.7,
@@ -427,25 +413,26 @@
      "mix_pct": {
       "wind": 36.6,
       "geothermal": 35.9,
-      "biomass": 19.7,
+      "biomass": 19.8,
       "gas": 3.6,
       "solar": 4.2
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 58.5,
+     "renewable_share": 0.992,
+     "mix_pct": {
+      "wind": 44.1,
+      "geothermal": 40.0,
+      "biomass": 15.1,
+      "gas": 0.8
      }
     }
    ]
   },
   "Ağrı": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 20.7,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 57.1,
-      "wind": 35.5,
-      "solar": 7.4
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 22.9,
@@ -555,23 +542,20 @@
       "wind": 15.4,
       "solar": 4.4
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 21.2,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 78.5,
+      "wind": 21.6
+     }
     }
    ]
   },
   "Aksaray": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 121.9,
-     "renewable_share": 0.886,
-     "mix_pct": {
-      "hydro": 14.3,
-      "wind": 41.5,
-      "biomass": 23.5,
-      "gas": 11.4,
-      "solar": 9.3
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 85.7,
@@ -703,22 +687,22 @@
       "gas": 4.7,
       "solar": 9.2
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 60.2,
+     "renewable_share": 0.988,
+     "mix_pct": {
+      "hydro": 32.5,
+      "wind": 48.4,
+      "biomass": 17.9,
+      "gas": 1.2
+     }
     }
    ]
   },
   "Amasya": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 54.9,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 29.5,
-      "wind": 50.4,
-      "biomass": 18.0,
-      "solar": 2.2
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 48.8,
@@ -831,7 +815,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 43.4,
+     "avg_intensity": 43.5,
      "renewable_share": 1.0,
      "mix_pct": {
       "hydro": 55.0,
@@ -839,23 +823,21 @@
       "biomass": 11.3,
       "solar": 1.7
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 38.1,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 48.3,
+      "wind": 42.2,
+      "biomass": 9.5
+     }
     }
    ]
   },
   "Ankara": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 588.2,
-     "renewable_share": 0.174,
-     "mix_pct": {
-      "gas": 44.0,
-      "coal": 38.6,
-      "hydro": 5.5,
-      "biomass": 10.1,
-      "solar": 1.8
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 552.3,
@@ -978,7 +960,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 534.3,
+     "avg_intensity": 534.4,
      "renewable_share": 0.33,
      "mix_pct": {
       "gas": 24.8,
@@ -987,23 +969,22 @@
       "biomass": 11.8,
       "solar": 2.4
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 544.2,
+     "renewable_share": 0.395,
+     "mix_pct": {
+      "gas": 9.7,
+      "coal": 50.8,
+      "hydro": 24.9,
+      "biomass": 14.7
+     }
     }
    ]
   },
   "Antalya": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 162.9,
-     "renewable_share": 0.745,
-     "mix_pct": {
-      "hydro": 43.9,
-      "gas": 25.5,
-      "wind": 15.2,
-      "biomass": 10.2,
-      "solar": 5.2
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 69.3,
@@ -1135,21 +1116,22 @@
       "biomass": 5.5,
       "solar": 3.6
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 43.3,
+     "renewable_share": 0.98,
+     "mix_pct": {
+      "hydro": 80.6,
+      "gas": 2.0,
+      "wind": 11.8,
+      "biomass": 5.5
+     }
     }
    ]
   },
   "Ardahan": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 21.4,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 72.2,
-      "wind": 24.3,
-      "solar": 3.5
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.1,
@@ -1259,21 +1241,20 @@
       "wind": 8.7,
       "solar": 1.7
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 22.4,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 88.0,
+      "wind": 12.0
+     }
     }
    ]
   },
   "Artvin": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 22.7,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 86.9,
-      "wind": 11.7,
-      "solar": 1.4
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.6,
@@ -1383,23 +1364,20 @@
       "wind": 3.4,
       "solar": 0.5
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 23.4,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 95.3,
+      "wind": 4.7
+     }
     }
    ]
   },
   "Aydın": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 38.6,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "geothermal": 75.0,
-      "wind": 19.5,
-      "hydro": 1.6,
-      "biomass": 3.2,
-      "solar": 0.8
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 39.2,
@@ -1528,26 +1506,25 @@
       "geothermal": 75.2,
       "wind": 17.2,
       "hydro": 3.9,
-      "biomass": 2.8,
+      "biomass": 2.9,
       "solar": 0.8
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 36.5,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "geothermal": 76.7,
+      "wind": 18.4,
+      "hydro": 2.9,
+      "biomass": 2.0
      }
     }
    ]
   },
   "Balıkesir": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 122.8,
-     "renewable_share": 0.809,
-     "mix_pct": {
-      "wind": 67.5,
-      "gas": 19.1,
-      "hydro": 3.5,
-      "biomass": 9.0,
-      "solar": 0.9
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 79.9,
@@ -1673,28 +1650,28 @@
      "avg_intensity": 84.9,
      "renewable_share": 0.893,
      "mix_pct": {
-      "wind": 67.9,
+      "wind": 68.0,
       "gas": 10.7,
       "hydro": 10.5,
       "biomass": 9.6,
       "solar": 1.2
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 36.5,
+     "renewable_share": 0.98,
+     "mix_pct": {
+      "wind": 83.3,
+      "gas": 2.0,
+      "hydro": 7.8,
+      "biomass": 6.9
      }
     }
    ]
   },
   "Bartın": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 783.9,
-     "renewable_share": 0.147,
-     "mix_pct": {
-      "coal": 85.3,
-      "hydro": 7.8,
-      "biomass": 6.3,
-      "solar": 0.6
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 703.2,
@@ -1807,7 +1784,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 678.2,
+     "avg_intensity": 678.3,
      "renewable_share": 0.267,
      "mix_pct": {
       "coal": 73.3,
@@ -1815,21 +1792,21 @@
       "biomass": 5.7,
       "solar": 0.7
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 666.1,
+     "renewable_share": 0.281,
+     "mix_pct": {
+      "coal": 71.9,
+      "hydro": 22.2,
+      "biomass": 5.9
+     }
     }
    ]
   },
   "Batman": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 165.7,
-     "renewable_share": 0.698,
-     "mix_pct": {
-      "hydro": 65.1,
-      "gas": 30.2,
-      "solar": 4.7
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 54.2,
@@ -1939,21 +1916,20 @@
       "gas": 6.4,
       "solar": 2.5
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 32.6,
+     "renewable_share": 0.982,
+     "mix_pct": {
+      "hydro": 98.2,
+      "gas": 1.9
+     }
     }
    ]
   },
   "Bayburt": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 21.2,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 68.0,
-      "wind": 27.6,
-      "solar": 4.5
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.0,
@@ -2063,23 +2039,20 @@
       "wind": 10.4,
       "solar": 2.3
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 22.1,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 85.6,
+      "wind": 14.4
+     }
     }
    ]
   },
   "Bilecik": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 142.3,
-     "renewable_share": 0.767,
-     "mix_pct": {
-      "hydro": 20.1,
-      "wind": 47.7,
-      "gas": 23.3,
-      "biomass": 7.7,
-      "solar": 1.2
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 73.8,
@@ -2211,21 +2184,22 @@
       "biomass": 6.1,
       "solar": 1.2
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 38.8,
+     "renewable_share": 0.978,
+     "mix_pct": {
+      "hydro": 42.4,
+      "wind": 50.1,
+      "gas": 2.2,
+      "biomass": 5.3
+     }
     }
    ]
   },
   "Bingöl": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 21.9,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 73.7,
-      "wind": 22.1,
-      "solar": 4.3
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.4,
@@ -2335,21 +2309,20 @@
       "wind": 7.7,
       "solar": 2.0
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 22.6,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 89.3,
+      "wind": 10.7
+     }
     }
    ]
   },
   "Bitlis": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 19.8,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 52.5,
-      "wind": 41.1,
-      "solar": 6.4
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 22.2,
@@ -2459,22 +2432,20 @@
       "wind": 19.0,
       "solar": 4.0
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 20.6,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 73.7,
+      "wind": 26.3
+     }
     }
    ]
   },
   "Bolu": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 658.4,
-     "renewable_share": 0.32,
-     "mix_pct": {
-      "coal": 68.0,
-      "hydro": 12.2,
-      "biomass": 18.8,
-      "solar": 1.1
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 556.6,
@@ -2587,7 +2558,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 528.6,
+     "avg_intensity": 528.7,
      "renewable_share": 0.461,
      "mix_pct": {
       "coal": 53.9,
@@ -2595,22 +2566,21 @@
       "biomass": 15.8,
       "solar": 1.1
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 515.6,
+     "renewable_share": 0.477,
+     "mix_pct": {
+      "coal": 52.3,
+      "hydro": 31.5,
+      "biomass": 16.1
+     }
     }
    ]
   },
   "Burdur": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 75.1,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 27.3,
-      "wind": 38.2,
-      "biomass": 26.5,
-      "solar": 8.0
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 64.0,
@@ -2731,24 +2701,21 @@
       "biomass": 17.0,
       "solar": 6.6
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 51.8,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 49.6,
+      "wind": 34.7,
+      "biomass": 15.7
+     }
     }
    ]
   },
   "Bursa": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 360.3,
-     "renewable_share": 0.403,
-     "mix_pct": {
-      "gas": 46.9,
-      "wind": 29.3,
-      "hydro": 5.9,
-      "coal": 12.8,
-      "biomass": 4.6,
-      "solar": 0.5
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 283.7,
@@ -2891,23 +2858,23 @@
       "biomass": 5.3,
       "solar": 0.7
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 188.0,
+     "renewable_share": 0.779,
+     "mix_pct": {
+      "gas": 8.3,
+      "wind": 50.8,
+      "hydro": 21.7,
+      "coal": 13.8,
+      "biomass": 5.5
+     }
     }
    ]
   },
   "Çanakkale": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 580.4,
-     "renewable_share": 0.337,
-     "mix_pct": {
-      "coal": 60.2,
-      "wind": 31.2,
-      "gas": 6.1,
-      "biomass": 2.2,
-      "solar": 0.3
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 592.4,
@@ -3039,22 +3006,22 @@
       "biomass": 2.4,
       "solar": 0.4
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 478.6,
+     "renewable_share": 0.475,
+     "mix_pct": {
+      "coal": 51.6,
+      "wind": 45.4,
+      "gas": 0.8,
+      "biomass": 2.1
+     }
     }
    ]
   },
   "Çankırı": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 387.4,
-     "renewable_share": 0.582,
-     "mix_pct": {
-      "hydro": 18.7,
-      "coal": 41.8,
-      "wind": 33.1,
-      "solar": 6.4
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 309.9,
@@ -3167,7 +3134,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 280.2,
+     "avg_intensity": 280.3,
      "renewable_share": 0.705,
      "mix_pct": {
       "hydro": 40.1,
@@ -3175,22 +3142,21 @@
       "wind": 24.6,
       "solar": 5.8
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 247.4,
+     "renewable_share": 0.74,
+     "mix_pct": {
+      "hydro": 39.1,
+      "coal": 26.0,
+      "wind": 34.9
+     }
     }
    ]
   },
   "Çorum": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 275.0,
-     "renewable_share": 0.71,
-     "mix_pct": {
-      "hydro": 33.9,
-      "wind": 32.4,
-      "coal": 29.0,
-      "solar": 4.7
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 190.9,
@@ -3303,7 +3269,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 165.0,
+     "avg_intensity": 165.1,
      "renewable_share": 0.837,
      "mix_pct": {
       "hydro": 60.9,
@@ -3311,23 +3277,21 @@
       "coal": 16.3,
       "solar": 3.5
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 146.0,
+     "renewable_share": 0.857,
+     "mix_pct": {
+      "hydro": 58.8,
+      "wind": 26.8,
+      "coal": 14.3
+     }
     }
    ]
   },
   "Denizli": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 57.8,
-     "renewable_share": 0.947,
-     "mix_pct": {
-      "geothermal": 74.3,
-      "hydro": 7.5,
-      "wind": 11.4,
-      "gas": 5.3,
-      "solar": 1.4
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 41.7,
@@ -3459,22 +3423,22 @@
       "gas": 2.3,
       "solar": 1.4
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 35.5,
+     "renewable_share": 0.995,
+     "mix_pct": {
+      "geothermal": 75.0,
+      "hydro": 14.2,
+      "wind": 10.3,
+      "gas": 0.5
+     }
     }
    ]
   },
   "Diyarbakır": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 124.3,
-     "renewable_share": 0.876,
-     "mix_pct": {
-      "hydro": 62.1,
-      "biomass": 20.3,
-      "gas": 12.4,
-      "solar": 5.3
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 58.6,
@@ -3595,22 +3559,21 @@
       "gas": 2.6,
       "solar": 2.9
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 44.5,
+     "renewable_share": 0.992,
+     "mix_pct": {
+      "hydro": 91.0,
+      "biomass": 8.2,
+      "gas": 0.7
+     }
     }
    ]
   },
   "Düzce": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 186.1,
-     "renewable_share": 0.826,
-     "mix_pct": {
-      "hydro": 40.6,
-      "biomass": 39.0,
-      "gas": 17.4,
-      "solar": 3.0
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 100.7,
@@ -3731,23 +3694,21 @@
       "gas": 5.0,
       "solar": 2.0
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 76.1,
+     "renewable_share": 0.986,
+     "mix_pct": {
+      "hydro": 76.5,
+      "biomass": 22.1,
+      "gas": 1.4
+     }
     }
    ]
   },
   "Edirne": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 242.1,
-     "renewable_share": 0.672,
-     "mix_pct": {
-      "wind": 60.3,
-      "gas": 17.9,
-      "coal": 14.9,
-      "biomass": 5.7,
-      "solar": 1.2
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 225.7,
@@ -3870,7 +3831,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 222.2,
+     "avg_intensity": 222.1,
      "renewable_share": 0.73,
      "mix_pct": {
       "wind": 64.8,
@@ -3879,21 +3840,22 @@
       "biomass": 6.5,
       "solar": 1.7
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 132.0,
+     "renewable_share": 0.866,
+     "mix_pct": {
+      "wind": 81.8,
+      "gas": 2.1,
+      "coal": 11.2,
+      "biomass": 4.8
+     }
     }
    ]
   },
   "Elazığ": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 21.8,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 74.4,
-      "wind": 21.8,
-      "solar": 3.8
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.3,
@@ -4003,21 +3965,20 @@
       "wind": 7.6,
       "solar": 1.8
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 22.6,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 89.5,
+      "wind": 10.4
+     }
     }
    ]
   },
   "Erzincan": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 21.9,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 72.9,
-      "wind": 22.4,
-      "solar": 4.7
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.4,
@@ -4127,21 +4088,20 @@
       "wind": 7.9,
       "solar": 2.3
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 22.6,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 89.0,
+      "wind": 11.0
+     }
     }
    ]
   },
   "Erzurum": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 21.2,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 66.4,
-      "wind": 28.3,
-      "solar": 5.3
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.1,
@@ -4251,23 +4211,20 @@
       "wind": 10.9,
       "solar": 2.8
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 22.0,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 84.9,
+      "wind": 15.1
+     }
     }
    ]
   },
   "Eskişehir": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 538.9,
-     "renewable_share": 0.287,
-     "mix_pct": {
-      "gas": 31.6,
-      "coal": 39.7,
-      "wind": 16.0,
-      "biomass": 10.6,
-      "solar": 2.2
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 545.6,
@@ -4399,23 +4356,22 @@
       "biomass": 13.0,
       "solar": 3.0
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 501.3,
+     "renewable_share": 0.455,
+     "mix_pct": {
+      "gas": 6.3,
+      "coal": 48.2,
+      "wind": 31.1,
+      "biomass": 14.4
+     }
     }
    ]
   },
   "Gaziantep": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 149.2,
-     "renewable_share": 0.789,
-     "mix_pct": {
-      "wind": 46.8,
-      "hydro": 10.3,
-      "gas": 21.1,
-      "biomass": 15.5,
-      "solar": 6.3
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 93.1,
@@ -4539,29 +4495,30 @@
     {
      "month": "2026-12",
      "avg_intensity": 95.1,
-     "renewable_share": 0.901,
+     "renewable_share": 0.902,
      "mix_pct": {
       "wind": 41.8,
       "hydro": 27.2,
-      "gas": 9.9,
+      "gas": 9.8,
       "biomass": 14.3,
       "solar": 6.8
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 54.0,
+     "renewable_share": 0.976,
+     "mix_pct": {
+      "wind": 59.3,
+      "hydro": 25.4,
+      "gas": 2.4,
+      "biomass": 12.8
      }
     }
    ]
   },
   "Giresun": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 20.9,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 73.1,
-      "wind": 25.5,
-      "solar": 1.4
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 22.8,
@@ -4671,21 +4628,20 @@
       "wind": 9.1,
       "solar": 0.6
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 22.4,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 87.6,
+      "wind": 12.4
+     }
     }
    ]
   },
   "Gümüşhane": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 21.7,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 75.9,
-      "wind": 21.3,
-      "solar": 2.9
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.3,
@@ -4795,21 +4751,20 @@
       "wind": 7.3,
       "solar": 1.3
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 22.7,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 90.0,
+      "wind": 10.0
+     }
     }
    ]
   },
   "Hakkari": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 22.3,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 75.7,
-      "wind": 19.5,
-      "solar": 4.8
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.6,
@@ -4919,23 +4874,20 @@
       "wind": 6.6,
       "solar": 2.3
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 22.8,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 90.8,
+      "wind": 9.2
+     }
     }
    ]
   },
   "Hatay": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 400.6,
-     "renewable_share": 0.545,
-     "mix_pct": {
-      "wind": 47.6,
-      "coal": 41.6,
-      "hydro": 5.8,
-      "gas": 4.0,
-      "solar": 1.1
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 380.5,
@@ -5067,21 +5019,22 @@
       "gas": 1.9,
       "solar": 1.2
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 269.8,
+     "renewable_share": 0.709,
+     "mix_pct": {
+      "wind": 57.8,
+      "coal": 28.7,
+      "hydro": 13.1,
+      "gas": 0.4
+     }
     }
    ]
   },
   "Iğdır": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 21.2,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 45.9,
-      "wind": 39.9,
-      "solar": 14.2
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.6,
@@ -5191,22 +5144,20 @@
       "wind": 19.5,
       "solar": 10.2
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 20.2,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 71.3,
+      "wind": 28.7
+     }
     }
    ]
   },
   "Isparta": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 66.2,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 28.1,
-      "wind": 41.9,
-      "biomass": 22.5,
-      "solar": 7.4
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 57.1,
@@ -5322,27 +5273,26 @@
      "avg_intensity": 50.9,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 53.0,
+      "hydro": 52.9,
       "wind": 26.8,
       "biomass": 14.3,
       "solar": 6.0
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 45.8,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 49.8,
+      "wind": 37.3,
+      "biomass": 12.9
      }
     }
    ]
   },
   "İstanbul": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 287.6,
-     "renewable_share": 0.501,
-     "mix_pct": {
-      "gas": 49.9,
-      "wind": 32.3,
-      "biomass": 17.2,
-      "solar": 0.7
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 204.6,
@@ -5463,24 +5413,21 @@
       "biomass": 23.4,
       "solar": 1.1
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 112.8,
+     "renewable_share": 0.898,
+     "mix_pct": {
+      "gas": 10.2,
+      "wind": 65.7,
+      "biomass": 24.1
+     }
     }
    ]
   },
   "İzmir": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 267.3,
-     "renewable_share": 0.607,
-     "mix_pct": {
-      "wind": 47.8,
-      "gas": 25.3,
-      "coal": 13.9,
-      "geothermal": 8.2,
-      "biomass": 4.0,
-      "solar": 0.8
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 235.9,
@@ -5623,22 +5570,23 @@
       "biomass": 4.6,
       "solar": 1.2
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 142.3,
+     "renewable_share": 0.849,
+     "mix_pct": {
+      "wind": 68.8,
+      "gas": 3.4,
+      "coal": 11.6,
+      "geothermal": 12.5,
+      "biomass": 3.7
+     }
     }
    ]
   },
   "Kahramanmaraş": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 722.2,
-     "renewable_share": 0.202,
-     "mix_pct": {
-      "coal": 79.8,
-      "hydro": 11.9,
-      "wind": 7.4,
-      "solar": 0.9
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 620.8,
@@ -5751,7 +5699,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 583.4,
+     "avg_intensity": 583.5,
      "renewable_share": 0.361,
      "mix_pct": {
       "coal": 63.9,
@@ -5759,22 +5707,21 @@
       "wind": 6.2,
       "solar": 0.9
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 552.6,
+     "renewable_share": 0.395,
+     "mix_pct": {
+      "coal": 60.5,
+      "hydro": 30.5,
+      "wind": 9.0
+     }
     }
    ]
   },
   "Karabük": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 663.4,
-     "renewable_share": 0.3,
-     "mix_pct": {
-      "coal": 70.0,
-      "hydro": 15.9,
-      "biomass": 12.7,
-      "solar": 1.4
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 537.9,
@@ -5887,7 +5834,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 502.2,
+     "avg_intensity": 502.3,
      "renewable_share": 0.478,
      "mix_pct": {
       "coal": 52.2,
@@ -5895,22 +5842,21 @@
       "biomass": 10.1,
       "solar": 1.3
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 488.5,
+     "renewable_share": 0.494,
+     "mix_pct": {
+      "coal": 50.6,
+      "hydro": 39.1,
+      "biomass": 10.3
+     }
     }
    ]
   },
   "Karaman": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 52.8,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 28.4,
-      "wind": 45.3,
-      "biomass": 16.0,
-      "solar": 10.3
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 46.9,
@@ -6031,21 +5977,21 @@
       "biomass": 10.0,
       "solar": 8.4
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 37.6,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 50.3,
+      "wind": 40.5,
+      "biomass": 9.2
+     }
     }
    ]
   },
   "Kars": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 21.2,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 66.4,
-      "wind": 28.3,
-      "solar": 5.3
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.1,
@@ -6155,22 +6101,20 @@
       "wind": 10.9,
       "solar": 2.8
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 22.0,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 84.9,
+      "wind": 15.1
+     }
     }
    ]
   },
   "Kastamonu": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 70.6,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 47.1,
-      "wind": 25.5,
-      "biomass": 24.0,
-      "solar": 3.5
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 53.6,
@@ -6291,23 +6235,21 @@
       "biomass": 11.8,
       "solar": 2.2
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 44.4,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 71.5,
+      "wind": 17.4,
+      "biomass": 11.0
+     }
     }
    ]
   },
   "Kayseri": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 107.7,
-     "renewable_share": 0.854,
-     "mix_pct": {
-      "wind": 55.1,
-      "hydro": 13.6,
-      "gas": 14.6,
-      "biomass": 10.6,
-      "solar": 6.2
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 66.5,
@@ -6434,27 +6376,27 @@
      "renewable_share": 0.937,
      "mix_pct": {
       "wind": 45.6,
-      "hydro": 32.9,
+      "hydro": 32.8,
       "gas": 6.3,
       "biomass": 8.9,
       "solar": 6.3
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 38.2,
+     "renewable_share": 0.986,
+     "mix_pct": {
+      "wind": 62.1,
+      "hydro": 28.9,
+      "gas": 1.4,
+      "biomass": 7.6
      }
     }
    ]
   },
   "Kilis": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 131.1,
-     "renewable_share": 0.805,
-     "mix_pct": {
-      "wind": 61.4,
-      "gas": 19.5,
-      "biomass": 11.1,
-      "solar": 8.0
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 89.9,
@@ -6567,7 +6509,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 97.3,
+     "avg_intensity": 97.2,
      "renewable_share": 0.884,
      "mix_pct": {
       "wind": 65.7,
@@ -6575,22 +6517,21 @@
       "biomass": 12.7,
       "solar": 10.0
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 44.4,
+     "renewable_share": 0.976,
+     "mix_pct": {
+      "wind": 87.6,
+      "gas": 2.4,
+      "biomass": 10.0
+     }
     }
    ]
   },
   "Kırıkkale": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 483.2,
-     "renewable_share": 0.121,
-     "mix_pct": {
-      "gas": 75.8,
-      "hydro": 9.0,
-      "coal": 12.0,
-      "solar": 3.2
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 369.1,
@@ -6711,22 +6652,21 @@
       "coal": 14.5,
       "solar": 4.4
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 316.4,
+     "renewable_share": 0.561,
+     "mix_pct": {
+      "gas": 22.4,
+      "hydro": 56.1,
+      "coal": 21.5
+     }
     }
    ]
   },
   "Kırklareli": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 241.8,
-     "renewable_share": 0.558,
-     "mix_pct": {
-      "gas": 44.2,
-      "wind": 46.3,
-      "biomass": 8.7,
-      "solar": 0.9
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 159.6,
@@ -6839,30 +6779,29 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 178.8,
-     "renewable_share": 0.703,
+     "avg_intensity": 178.7,
+     "renewable_share": 0.704,
      "mix_pct": {
-      "gas": 29.7,
+      "gas": 29.6,
       "wind": 57.4,
       "biomass": 11.6,
       "solar": 1.4
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 69.8,
+     "renewable_share": 0.925,
+     "mix_pct": {
+      "gas": 7.5,
+      "wind": 82.2,
+      "biomass": 10.3
      }
     }
    ]
   },
   "Kırşehir": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 62.0,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "wind": 58.9,
-      "hydro": 12.6,
-      "biomass": 21.6,
-      "solar": 6.8
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 60.8,
@@ -6983,23 +6922,21 @@
       "biomass": 17.4,
       "solar": 6.7
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 45.0,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "wind": 62.1,
+      "hydro": 23.9,
+      "biomass": 14.1
+     }
     }
    ]
   },
   "Kocaeli": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 362.9,
-     "renewable_share": 0.376,
-     "mix_pct": {
-      "gas": 56.0,
-      "wind": 24.3,
-      "biomass": 12.2,
-      "coal": 6.4,
-      "solar": 1.1
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 298.7,
@@ -7131,24 +7068,22 @@
       "coal": 8.6,
       "solar": 1.8
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 204.3,
+     "renewable_share": 0.769,
+     "mix_pct": {
+      "gas": 13.7,
+      "wind": 56.9,
+      "biomass": 20.0,
+      "coal": 9.4
+     }
     }
    ]
   },
   "Konya": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 268.4,
-     "renewable_share": 0.662,
-     "mix_pct": {
-      "wind": 35.4,
-      "hydro": 6.1,
-      "gas": 19.0,
-      "coal": 14.8,
-      "biomass": 14.1,
-      "solar": 10.6
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 219.7,
@@ -7291,22 +7226,23 @@
       "biomass": 13.9,
       "solar": 11.7
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 172.8,
+     "renewable_share": 0.843,
+     "mix_pct": {
+      "wind": 52.6,
+      "hydro": 17.7,
+      "gas": 2.7,
+      "coal": 13.1,
+      "biomass": 13.9
+     }
     }
    ]
   },
   "Kütahya": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 731.4,
-     "renewable_share": 0.193,
-     "mix_pct": {
-      "coal": 80.7,
-      "wind": 9.8,
-      "geothermal": 8.4,
-      "solar": 1.1
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 723.2,
@@ -7419,7 +7355,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 716.2,
+     "avg_intensity": 716.3,
      "renewable_share": 0.21,
      "mix_pct": {
       "coal": 79.0,
@@ -7427,22 +7363,21 @@
       "geothermal": 9.6,
       "solar": 1.4
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 655.6,
+     "renewable_share": 0.279,
+     "mix_pct": {
+      "coal": 72.1,
+      "wind": 14.3,
+      "geothermal": 13.6
+     }
     }
    ]
   },
   "Malatya": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 68.6,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 36.3,
-      "wind": 31.9,
-      "biomass": 22.9,
-      "solar": 8.9
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 55.4,
@@ -7563,23 +7498,21 @@
       "biomass": 12.9,
       "solar": 6.6
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 45.9,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 61.9,
+      "wind": 25.9,
+      "biomass": 12.3
+     }
     }
    ]
   },
   "Manisa": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 459.4,
-     "renewable_share": 0.504,
-     "mix_pct": {
-      "coal": 49.6,
-      "wind": 22.7,
-      "geothermal": 24.9,
-      "hydro": 2.0,
-      "solar": 0.7
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 441.1,
@@ -7702,7 +7635,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 424.2,
+     "avg_intensity": 424.3,
      "renewable_share": 0.544,
      "mix_pct": {
       "coal": 45.6,
@@ -7711,22 +7644,22 @@
       "hydro": 5.3,
       "solar": 0.8
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 335.9,
+     "renewable_share": 0.645,
+     "mix_pct": {
+      "coal": 35.5,
+      "wind": 27.3,
+      "geothermal": 32.5,
+      "hydro": 4.7
+     }
     }
    ]
   },
   "Mardin": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 109.6,
-     "renewable_share": 0.81,
-     "mix_pct": {
-      "hydro": 28.2,
-      "wind": 40.3,
-      "gas": 19.0,
-      "solar": 12.5
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 49.7,
@@ -7847,23 +7780,21 @@
       "gas": 6.3,
       "solar": 10.7
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 27.0,
+     "renewable_share": 0.982,
+     "mix_pct": {
+      "hydro": 58.4,
+      "wind": 39.9,
+      "gas": 1.8
+     }
     }
    ]
   },
   "Mersin": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 123.4,
-     "renewable_share": 0.839,
-     "mix_pct": {
-      "hydro": 22.3,
-      "wind": 43.5,
-      "gas": 16.1,
-      "biomass": 14.3,
-      "solar": 3.8
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 71.9,
@@ -7995,22 +7926,22 @@
       "biomass": 10.6,
       "solar": 3.5
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 44.6,
+     "renewable_share": 0.985,
+     "mix_pct": {
+      "hydro": 45.3,
+      "wind": 43.8,
+      "gas": 1.5,
+      "biomass": 9.4
+     }
     }
    ]
   },
   "Muğla": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 763.3,
-     "renewable_share": 0.155,
-     "mix_pct": {
-      "coal": 84.5,
-      "hydro": 5.8,
-      "wind": 8.7,
-      "solar": 0.9
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 707.3,
@@ -8123,29 +8054,29 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 683.1,
-     "renewable_share": 0.247,
+     "avg_intensity": 683.2,
+     "renewable_share": 0.246,
      "mix_pct": {
-      "coal": 75.3,
+      "coal": 75.4,
       "hydro": 15.4,
       "wind": 8.2,
       "solar": 1.1
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 649.6,
+     "renewable_share": 0.284,
+     "mix_pct": {
+      "coal": 71.6,
+      "hydro": 16.4,
+      "wind": 12.1
      }
     }
    ]
   },
   "Muş": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 21.3,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 64.7,
-      "wind": 29.0,
-      "solar": 6.2
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.2,
@@ -8255,22 +8186,20 @@
       "wind": 11.4,
       "solar": 3.4
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 21.9,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 84.1,
+      "wind": 15.9
+     }
     }
    ]
   },
   "Nevşehir": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 75.1,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 26.2,
-      "wind": 35.9,
-      "biomass": 26.1,
-      "solar": 11.8
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 63.8,
@@ -8391,22 +8320,21 @@
       "biomass": 16.8,
       "solar": 9.9
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 52.8,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 49.9,
+      "wind": 34.0,
+      "biomass": 16.1
+     }
     }
    ]
   },
   "Niğde": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 73.0,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 21.3,
-      "wind": 41.4,
-      "biomass": 25.4,
-      "solar": 11.9
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 64.7,
@@ -8527,22 +8455,21 @@
       "biomass": 17.6,
       "solar": 10.4
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 52.6,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 41.8,
+      "wind": 41.7,
+      "biomass": 16.5
+     }
     }
    ]
   },
   "Ordu": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 44.8,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 56.8,
-      "wind": 30.2,
-      "biomass": 11.9,
-      "solar": 1.1
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 36.3,
@@ -8658,27 +8585,26 @@
      "avg_intensity": 33.1,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 81.0,
+      "hydro": 80.9,
       "wind": 13.2,
       "biomass": 5.2,
       "solar": 0.6
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 31.4,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 77.3,
+      "wind": 18.0,
+      "biomass": 4.7
      }
     }
    ]
   },
   "Osmaniye": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 32.2,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "wind": 68.2,
-      "hydro": 21.9,
-      "biomass": 8.2,
-      "solar": 1.8
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 32.3,
@@ -8799,21 +8725,21 @@
       "biomass": 5.7,
       "solar": 1.5
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 25.1,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "wind": 60.5,
+      "hydro": 35.1,
+      "biomass": 4.4
+     }
     }
    ]
   },
   "Rize": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 22.3,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 83.5,
-      "wind": 15.0,
-      "solar": 1.6
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.5,
@@ -8923,23 +8849,20 @@
       "wind": 4.6,
       "solar": 0.6
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 23.2,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 93.7,
+      "wind": 6.3
+     }
     }
    ]
   },
   "Sakarya": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 281.9,
-     "renewable_share": 0.49,
-     "mix_pct": {
-      "gas": 51.0,
-      "hydro": 13.9,
-      "wind": 23.1,
-      "biomass": 11.1,
-      "solar": 0.9
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 152.9,
@@ -9063,31 +8986,30 @@
     {
      "month": "2026-12",
      "avg_intensity": 161.2,
-     "renewable_share": 0.748,
+     "renewable_share": 0.749,
      "mix_pct": {
-      "gas": 25.2,
+      "gas": 25.1,
       "hydro": 40.8,
-      "wind": 21.9,
+      "wind": 22.0,
       "biomass": 11.0,
       "solar": 1.1
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 80.3,
+     "renewable_share": 0.921,
+     "mix_pct": {
+      "gas": 7.9,
+      "hydro": 45.9,
+      "wind": 34.6,
+      "biomass": 11.7
      }
     }
    ]
   },
   "Samsun": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 244.1,
-     "renewable_share": 0.574,
-     "mix_pct": {
-      "gas": 42.6,
-      "hydro": 20.0,
-      "wind": 24.5,
-      "biomass": 11.9,
-      "solar": 1.0
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 123.2,
@@ -9211,30 +9133,30 @@
     {
      "month": "2026-12",
      "avg_intensity": 126.9,
-     "renewable_share": 0.818,
+     "renewable_share": 0.819,
      "mix_pct": {
-      "gas": 18.2,
+      "gas": 18.1,
       "hydro": 50.8,
       "wind": 20.0,
       "biomass": 10.1,
       "solar": 1.0
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 65.9,
+     "renewable_share": 0.947,
+     "mix_pct": {
+      "gas": 5.3,
+      "hydro": 54.3,
+      "wind": 30.2,
+      "biomass": 10.2
      }
     }
    ]
   },
   "Şanlıurfa": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 137.9,
-     "renewable_share": 0.837,
-     "mix_pct": {
-      "hydro": 58.4,
-      "gas": 16.3,
-      "biomass": 17.8,
-      "solar": 7.5
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 61.4,
@@ -9355,21 +9277,21 @@
       "biomass": 7.6,
       "solar": 4.4
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 45.0,
+     "renewable_share": 0.989,
+     "mix_pct": {
+      "hydro": 91.1,
+      "gas": 1.1,
+      "biomass": 7.8
+     }
     }
    ]
   },
   "Siirt": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 22.6,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 80.8,
-      "wind": 15.7,
-      "solar": 3.5
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.7,
@@ -9479,22 +9401,20 @@
       "wind": 5.0,
       "solar": 1.5
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 23.1,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 93.1,
+      "wind": 6.9
+     }
     }
    ]
   },
   "Sinop": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 41.5,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 47.1,
-      "wind": 40.3,
-      "biomass": 10.9,
-      "solar": 1.7
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 35.7,
@@ -9607,7 +9527,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 32.6,
+     "avg_intensity": 32.7,
      "renewable_share": 1.0,
      "mix_pct": {
       "hydro": 73.4,
@@ -9615,21 +9535,21 @@
       "biomass": 5.4,
       "solar": 1.0
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 30.3,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 68.1,
+      "wind": 27.1,
+      "biomass": 4.8
+     }
     }
    ]
   },
   "Şırnak": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 856.2,
-     "renewable_share": 0.05,
-     "mix_pct": {
-      "coal": 95.0,
-      "hydro": 3.6,
-      "solar": 1.4
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 810.7,
@@ -9732,29 +9652,27 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 798.1,
+     "avg_intensity": 798.2,
      "renewable_share": 0.117,
      "mix_pct": {
       "coal": 88.3,
       "hydro": 10.0,
       "solar": 1.6
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 801.0,
+     "renewable_share": 0.113,
+     "mix_pct": {
+      "coal": 88.7,
+      "hydro": 11.3
+     }
     }
    ]
   },
   "Sivas": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 566.5,
-     "renewable_share": 0.377,
-     "mix_pct": {
-      "coal": 62.3,
-      "hydro": 12.4,
-      "wind": 23.8,
-      "solar": 1.5
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 488.7,
@@ -9867,31 +9785,29 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 452.9,
+     "avg_intensity": 453.0,
      "renewable_share": 0.508,
      "mix_pct": {
       "coal": 49.2,
-      "hydro": 29.6,
+      "hydro": 29.5,
       "wind": 19.7,
       "solar": 1.6
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 400.6,
+     "renewable_share": 0.566,
+     "mix_pct": {
+      "coal": 43.4,
+      "hydro": 29.0,
+      "wind": 27.6
      }
     }
    ]
   },
   "Tekirdağ": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 354.2,
-     "renewable_share": 0.43,
-     "mix_pct": {
-      "gas": 42.7,
-      "wind": 37.1,
-      "coal": 14.2,
-      "biomass": 5.4,
-      "solar": 0.5
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 317.8,
@@ -10014,31 +9930,31 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 319.1,
+     "avg_intensity": 319.0,
      "renewable_share": 0.542,
      "mix_pct": {
-      "gas": 28.1,
+      "gas": 28.0,
       "wind": 46.3,
       "coal": 17.7,
-      "biomass": 7.1,
+      "biomass": 7.2,
       "solar": 0.8
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 207.1,
+     "renewable_share": 0.76,
+     "mix_pct": {
+      "gas": 7.9,
+      "wind": 69.1,
+      "coal": 16.1,
+      "biomass": 6.9
      }
     }
    ]
   },
   "Tokat": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 40.0,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 40.1,
-      "wind": 46.9,
-      "biomass": 10.5,
-      "solar": 2.5
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 35.8,
@@ -10159,21 +10075,21 @@
       "biomass": 5.7,
       "solar": 1.7
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 29.7,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 60.5,
+      "wind": 34.5,
+      "biomass": 5.0
+     }
     }
    ]
   },
   "Trabzon": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 21.6,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 77.3,
-      "wind": 20.8,
-      "solar": 1.9
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.2,
@@ -10283,21 +10199,20 @@
       "wind": 7.0,
       "solar": 0.8
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 22.8,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 90.4,
+      "wind": 9.6
+     }
     }
    ]
   },
   "Tunceli": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 22.5,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 81.5,
-      "wind": 15.5,
-      "solar": 3.1
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 23.6,
@@ -10407,23 +10322,20 @@
       "wind": 4.9,
       "solar": 1.3
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 23.1,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 93.2,
+      "wind": 6.8
+     }
     }
    ]
   },
   "Uşak": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 97.3,
-     "renewable_share": 0.913,
-     "mix_pct": {
-      "wind": 43.7,
-      "geothermal": 25.5,
-      "biomass": 16.5,
-      "gas": 8.7,
-      "solar": 5.6
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 78.9,
@@ -10555,22 +10467,22 @@
       "gas": 4.6,
       "solar": 6.6
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 53.1,
+     "renewable_share": 0.99,
+     "mix_pct": {
+      "wind": 53.3,
+      "geothermal": 32.6,
+      "biomass": 13.1,
+      "gas": 1.0
+     }
     }
    ]
   },
   "Van": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 25.1,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "hydro": 37.2,
-      "wind": 29.8,
-      "geothermal": 21.9,
-      "solar": 11.1
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 25.7,
@@ -10691,22 +10603,21 @@
       "geothermal": 13.2,
       "solar": 8.2
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 23.6,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "hydro": 59.7,
+      "wind": 22.3,
+      "geothermal": 18.0
+     }
     }
    ]
   },
   "Yalova": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 151.9,
-     "renewable_share": 0.759,
-     "mix_pct": {
-      "wind": 63.4,
-      "gas": 24.1,
-      "biomass": 11.5,
-      "solar": 1.1
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 104.1,
@@ -10827,22 +10738,21 @@
       "biomass": 13.7,
       "solar": 1.5
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 46.5,
+     "renewable_share": 0.972,
+     "mix_pct": {
+      "wind": 87.2,
+      "gas": 2.9,
+      "biomass": 9.9
+     }
     }
    ]
   },
   "Yozgat": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 61.5,
-     "renewable_share": 1.0,
-     "mix_pct": {
-      "wind": 58.3,
-      "hydro": 13.9,
-      "biomass": 21.3,
-      "solar": 6.5
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 59.7,
@@ -10963,22 +10873,21 @@
       "biomass": 16.8,
       "solar": 6.3
      }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 44.3,
+     "renewable_share": 1.0,
+     "mix_pct": {
+      "wind": 60.2,
+      "hydro": 26.1,
+      "biomass": 13.7
+     }
     }
    ]
   },
   "Zonguldak": {
    "months": [
-    {
-     "month": "2026-01",
-     "avg_intensity": 849.3,
-     "renewable_share": 0.057,
-     "mix_pct": {
-      "coal": 94.3,
-      "hydro": 1.8,
-      "wind": 3.7,
-      "solar": 0.3
-     }
-    },
     {
      "month": "2026-02",
      "avg_intensity": 828.7,
@@ -11091,13 +11000,23 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 818.7,
+     "avg_intensity": 818.8,
      "renewable_share": 0.092,
      "mix_pct": {
       "coal": 90.8,
       "hydro": 5.2,
       "wind": 3.7,
       "solar": 0.3
+     }
+    },
+    {
+     "month": "2027-01",
+     "avg_intensity": 800.7,
+     "renewable_share": 0.113,
+     "mix_pct": {
+      "coal": 88.7,
+      "hydro": 5.7,
+      "wind": 5.6
      }
     }
    ]
