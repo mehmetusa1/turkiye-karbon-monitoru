@@ -1,6 +1,6 @@
 {
  "is_sample": false,
- "updated": "2027-01-02T12:00:00+03:00",
+ "updated": "2027-01-02T18:00:00+03:00",
  "provinces": {
   "Adana": {
    "months": [
@@ -138,13 +138,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 333.7,
-     "renewable_share": 0.664,
+     "avg_intensity": 329.2,
+     "renewable_share": 0.669,
      "mix_pct": {
-      "hydro": 41.4,
-      "coal": 33.6,
-      "wind": 14.4,
-      "biomass": 8.3,
+      "hydro": 41.7,
+      "coal": 33.1,
+      "wind": 14.6,
+      "biomass": 8.1,
       "solar": 2.4
      }
     }
@@ -275,13 +275,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 34.8,
+     "avg_intensity": 34.6,
      "renewable_share": 0.975,
      "mix_pct": {
-      "hydro": 71.7,
+      "hydro": 71.4,
       "gas": 2.5,
-      "wind": 18.0,
-      "solar": 7.8
+      "wind": 18.1,
+      "solar": 8.0
      }
     }
    ]
@@ -422,14 +422,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 63.8,
+     "avg_intensity": 63.0,
      "renewable_share": 0.991,
      "mix_pct": {
-      "wind": 44.5,
-      "geothermal": 31.5,
-      "biomass": 17.4,
+      "wind": 45.4,
+      "geothermal": 30.8,
+      "biomass": 17.1,
       "gas": 0.9,
-      "solar": 5.7
+      "solar": 5.8
      }
     }
    ]
@@ -551,9 +551,9 @@
      "avg_intensity": 22.4,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 67.2,
-      "wind": 24.0,
-      "solar": 8.8
+      "hydro": 66.9,
+      "wind": 24.1,
+      "solar": 9.1
      }
     }
    ]
@@ -694,14 +694,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 65.2,
+     "avg_intensity": 64.0,
      "renewable_share": 0.986,
      "mix_pct": {
       "hydro": 23.0,
-      "wind": 43.6,
-      "biomass": 18.4,
+      "wind": 43.7,
+      "biomass": 17.9,
       "gas": 1.4,
-      "solar": 13.5
+      "solar": 14.0
      }
     }
    ]
@@ -831,13 +831,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 43.5,
+     "avg_intensity": 42.9,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 39.9,
-      "wind": 45.0,
-      "biomass": 12.0,
-      "solar": 3.0
+      "hydro": 39.8,
+      "wind": 45.4,
+      "biomass": 11.8,
+      "solar": 3.1
      }
     }
    ]
@@ -978,14 +978,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 505.3,
-     "renewable_share": 0.431,
+     "avg_intensity": 501.3,
+     "renewable_share": 0.436,
      "mix_pct": {
-      "gas": 13.2,
-      "coal": 43.7,
-      "hydro": 20.2,
-      "biomass": 17.5,
-      "solar": 5.4
+      "gas": 13.1,
+      "coal": 43.3,
+      "hydro": 20.6,
+      "biomass": 17.4,
+      "solar": 5.6
      }
     }
    ]
@@ -1126,14 +1126,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 52.8,
-     "renewable_share": 0.969,
+     "avg_intensity": 52.2,
+     "renewable_share": 0.97,
      "mix_pct": {
-      "hydro": 69.0,
-      "gas": 3.1,
+      "hydro": 68.8,
+      "gas": 3.0,
       "wind": 13.1,
-      "biomass": 7.2,
-      "solar": 7.7
+      "biomass": 7.0,
+      "solar": 8.0
      }
     }
    ]
@@ -1255,9 +1255,9 @@
      "avg_intensity": 22.8,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 81.6,
-      "wind": 14.5,
-      "solar": 3.8
+      "hydro": 81.4,
+      "wind": 14.7,
+      "solar": 3.9
      }
     }
    ]
@@ -1379,9 +1379,9 @@
      "avg_intensity": 23.4,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 92.6,
-      "wind": 6.0,
-      "solar": 1.3
+      "hydro": 92.5,
+      "wind": 6.1,
+      "solar": 1.4
      }
     }
    ]
@@ -1522,12 +1522,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 37.0,
+     "avg_intensity": 36.7,
      "renewable_share": 1.0,
      "mix_pct": {
-      "geothermal": 71.5,
-      "wind": 21.9,
-      "hydro": 2.6,
+      "geothermal": 70.7,
+      "wind": 22.7,
+      "hydro": 2.7,
       "biomass": 2.7,
       "solar": 1.2
      }
@@ -1661,7 +1661,7 @@
      "avg_intensity": 84.9,
      "renewable_share": 0.893,
      "mix_pct": {
-      "wind": 68.0,
+      "wind": 67.9,
       "gas": 10.7,
       "hydro": 10.5,
       "biomass": 9.6,
@@ -1670,13 +1670,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 42.2,
-     "renewable_share": 0.974,
+     "avg_intensity": 41.3,
+     "renewable_share": 0.975,
      "mix_pct": {
-      "wind": 81.7,
-      "gas": 2.6,
-      "hydro": 6.0,
-      "biomass": 8.0,
+      "wind": 82.1,
+      "gas": 2.5,
+      "hydro": 5.9,
+      "biomass": 7.8,
       "solar": 1.7
      }
     }
@@ -1807,13 +1807,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 659.1,
-     "renewable_share": 0.294,
+     "avg_intensity": 655.3,
+     "renewable_share": 0.298,
      "mix_pct": {
-      "coal": 70.6,
-      "hydro": 20.0,
+      "coal": 70.2,
+      "hydro": 20.4,
       "biomass": 8.0,
-      "solar": 1.4
+      "solar": 1.5
      }
     }
    ]
@@ -1932,12 +1932,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 39.8,
-     "renewable_share": 0.968,
+     "avg_intensity": 39.6,
+     "renewable_share": 0.969,
      "mix_pct": {
-      "hydro": 90.8,
-      "gas": 3.2,
-      "solar": 6.1
+      "hydro": 90.6,
+      "gas": 3.1,
+      "solar": 6.3
      }
     }
    ]
@@ -2059,9 +2059,9 @@
      "avg_intensity": 22.6,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 77.8,
-      "wind": 17.1,
-      "solar": 5.1
+      "hydro": 77.6,
+      "wind": 17.3,
+      "solar": 5.2
      }
     }
    ]
@@ -2202,13 +2202,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 46.2,
-     "renewable_share": 0.968,
+     "avg_intensity": 45.4,
+     "renewable_share": 0.969,
      "mix_pct": {
-      "hydro": 34.9,
-      "wind": 53.1,
-      "gas": 3.2,
-      "biomass": 6.7,
+      "hydro": 34.8,
+      "wind": 53.4,
+      "gas": 3.1,
+      "biomass": 6.5,
       "solar": 2.2
      }
     }
@@ -2331,9 +2331,9 @@
      "avg_intensity": 23.1,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 82.4,
-      "wind": 12.9,
-      "solar": 4.6
+      "hydro": 82.2,
+      "wind": 13.0,
+      "solar": 4.8
      }
     }
    ]
@@ -2455,9 +2455,9 @@
      "avg_intensity": 21.5,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 63.1,
-      "wind": 29.2,
-      "solar": 7.8
+      "hydro": 62.7,
+      "wind": 29.3,
+      "solar": 8.0
      }
     }
    ]
@@ -2587,13 +2587,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 500.1,
-     "renewable_share": 0.506,
+     "avg_intensity": 496.2,
+     "renewable_share": 0.51,
      "mix_pct": {
-      "coal": 49.4,
-      "hydro": 27.4,
-      "biomass": 21.0,
-      "solar": 2.2
+      "coal": 49.0,
+      "hydro": 27.9,
+      "biomass": 20.8,
+      "solar": 2.3
      }
     }
    ]
@@ -2723,13 +2723,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 57.8,
+     "avg_intensity": 56.9,
      "renewable_share": 1.0,
      "mix_pct": {
       "hydro": 37.8,
-      "wind": 33.9,
-      "biomass": 17.7,
-      "solar": 10.6
+      "wind": 34.1,
+      "biomass": 17.2,
+      "solar": 11.0
      }
     }
    ]
@@ -2881,14 +2881,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 188.1,
-     "renewable_share": 0.768,
+     "avg_intensity": 184.4,
+     "renewable_share": 0.773,
      "mix_pct": {
-      "gas": 11.3,
-      "wind": 51.7,
+      "gas": 11.1,
+      "wind": 52.2,
       "hydro": 17.2,
-      "coal": 11.9,
-      "biomass": 6.6,
+      "coal": 11.7,
+      "biomass": 6.4,
       "solar": 1.4
      }
     }
@@ -3030,13 +3030,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 439.3,
-     "renewable_share": 0.52,
+     "avg_intensity": 432.3,
+     "renewable_share": 0.528,
      "mix_pct": {
-      "coal": 46.9,
-      "wind": 48.7,
+      "coal": 46.1,
+      "wind": 49.5,
       "gas": 1.1,
-      "biomass": 2.7,
+      "biomass": 2.6,
       "solar": 0.6
      }
     }
@@ -3167,13 +3167,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 217.1,
-     "renewable_share": 0.776,
+     "avg_intensity": 212.6,
+     "renewable_share": 0.781,
      "mix_pct": {
       "hydro": 31.4,
-      "coal": 22.4,
-      "wind": 36.2,
-      "solar": 10.0
+      "coal": 21.9,
+      "wind": 36.4,
+      "solar": 10.3
      }
     }
    ]
@@ -3303,13 +3303,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 137.5,
-     "renewable_share": 0.867,
+     "avg_intensity": 134.9,
+     "renewable_share": 0.87,
      "mix_pct": {
-      "hydro": 50.2,
-      "wind": 29.8,
-      "coal": 13.3,
-      "solar": 6.8
+      "hydro": 50.1,
+      "wind": 30.0,
+      "coal": 13.0,
+      "solar": 7.0
      }
     }
    ]
@@ -3450,14 +3450,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 36.2,
+     "avg_intensity": 36.0,
      "renewable_share": 0.993,
      "mix_pct": {
-      "geothermal": 71.3,
-      "hydro": 13.1,
-      "wind": 12.5,
+      "geothermal": 70.5,
+      "hydro": 13.5,
+      "wind": 13.0,
       "gas": 0.7,
-      "solar": 2.2
+      "solar": 2.3
      }
     }
    ]
@@ -3587,13 +3587,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 53.8,
+     "avg_intensity": 53.4,
      "renewable_share": 0.988,
      "mix_pct": {
-      "hydro": 81.2,
-      "biomass": 11.2,
+      "hydro": 81.1,
+      "biomass": 11.0,
       "gas": 1.2,
-      "solar": 6.4
+      "solar": 6.7
      }
     }
    ]
@@ -3712,7 +3712,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 92.1,
+     "avg_intensity": 92.2,
      "renewable_share": 0.95,
      "mix_pct": {
       "hydro": 71.3,
@@ -3723,13 +3723,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 93.3,
-     "renewable_share": 0.978,
+     "avg_intensity": 92.4,
+     "renewable_share": 0.979,
      "mix_pct": {
-      "hydro": 65.1,
-      "biomass": 28.4,
-      "gas": 2.2,
-      "solar": 4.4
+      "hydro": 65.4,
+      "biomass": 28.0,
+      "gas": 2.1,
+      "solar": 4.5
      }
     }
    ]
@@ -3870,13 +3870,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 121.0,
-     "renewable_share": 0.878,
+     "avg_intensity": 118.1,
+     "renewable_share": 0.882,
      "mix_pct": {
-      "wind": 79.9,
-      "gas": 2.7,
-      "coal": 9.5,
-      "biomass": 5.6,
+      "wind": 80.4,
+      "gas": 2.6,
+      "coal": 9.2,
+      "biomass": 5.4,
       "solar": 2.4
      }
     }
@@ -3996,12 +3996,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 23.0,
+     "avg_intensity": 23.1,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 83.2,
-      "wind": 12.7,
-      "solar": 4.1
+      "hydro": 82.9,
+      "wind": 12.8,
+      "solar": 4.2
      }
     }
    ]
@@ -4123,9 +4123,9 @@
      "avg_intensity": 23.2,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 81.7,
-      "wind": 13.1,
-      "solar": 5.2
+      "hydro": 81.4,
+      "wind": 13.3,
+      "solar": 5.3
      }
     }
    ]
@@ -4247,9 +4247,9 @@
      "avg_intensity": 22.7,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 76.2,
-      "wind": 17.7,
-      "solar": 6.1
+      "hydro": 75.9,
+      "wind": 17.8,
+      "solar": 6.3
      }
     }
    ]
@@ -4378,7 +4378,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 539.0,
+     "avg_intensity": 538.9,
      "renewable_share": 0.352,
      "mix_pct": {
       "gas": 19.0,
@@ -4390,14 +4390,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 437.3,
-     "renewable_share": 0.526,
+     "avg_intensity": 432.2,
+     "renewable_share": 0.531,
      "mix_pct": {
-      "gas": 8.0,
-      "coal": 39.5,
-      "wind": 30.7,
-      "biomass": 16.2,
-      "solar": 5.7
+      "gas": 7.9,
+      "coal": 39.0,
+      "wind": 31.3,
+      "biomass": 16.0,
+      "solar": 5.8
      }
     }
    ]
@@ -4538,14 +4538,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 60.4,
+     "avg_intensity": 59.3,
      "renewable_share": 0.971,
      "mix_pct": {
-      "wind": 54.7,
+      "wind": 54.9,
       "hydro": 18.4,
       "gas": 2.9,
-      "biomass": 13.7,
-      "solar": 10.4
+      "biomass": 13.3,
+      "solar": 10.6
      }
     }
    ]
@@ -4667,8 +4667,8 @@
      "avg_intensity": 22.2,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 83.1,
-      "wind": 15.4,
+      "hydro": 82.9,
+      "wind": 15.5,
       "solar": 1.5
      }
     }
@@ -4791,9 +4791,9 @@
      "avg_intensity": 22.9,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 84.6,
-      "wind": 12.3,
-      "solar": 3.1
+      "hydro": 84.4,
+      "wind": 12.4,
+      "solar": 3.2
      }
     }
    ]
@@ -4912,12 +4912,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 23.4,
+     "avg_intensity": 23.5,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 83.7,
-      "wind": 11.1,
-      "solar": 5.2
+      "hydro": 83.4,
+      "wind": 11.2,
+      "solar": 5.4
      }
     }
    ]
@@ -5058,11 +5058,11 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 245.3,
-     "renewable_share": 0.736,
+     "avg_intensity": 240.0,
+     "renewable_share": 0.742,
      "mix_pct": {
-      "wind": 60.9,
-      "coal": 25.8,
+      "wind": 61.5,
+      "coal": 25.2,
       "hydro": 10.7,
       "gas": 0.6,
       "solar": 2.0
@@ -5184,12 +5184,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 23.2,
+     "avg_intensity": 23.3,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 55.0,
-      "wind": 28.3,
-      "solar": 16.7
+      "hydro": 54.4,
+      "wind": 28.1,
+      "solar": 17.5
      }
     }
    ]
@@ -5319,13 +5319,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 51.3,
+     "avg_intensity": 50.6,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 38.4,
-      "wind": 37.0,
-      "biomass": 14.8,
-      "solar": 9.8
+      "hydro": 38.3,
+      "wind": 37.1,
+      "biomass": 14.4,
+      "solar": 10.1
      }
     }
    ]
@@ -5449,18 +5449,18 @@
      "mix_pct": {
       "gas": 33.7,
       "wind": 41.7,
-      "biomass": 23.4,
+      "biomass": 23.5,
       "solar": 1.1
      }
     },
     {
      "month": "2027-01",
-     "avg_intensity": 127.2,
-     "renewable_share": 0.876,
+     "avg_intensity": 124.8,
+     "renewable_share": 0.878,
      "mix_pct": {
-      "gas": 12.4,
-      "wind": 59.9,
-      "biomass": 25.7,
+      "gas": 12.2,
+      "wind": 60.7,
+      "biomass": 25.1,
       "solar": 2.0
      }
     }
@@ -5600,7 +5600,7 @@
     },
     {
      "month": "2026-12",
-     "avg_intensity": 235.4,
+     "avg_intensity": 235.5,
      "renewable_share": 0.692,
      "mix_pct": {
       "wind": 52.9,
@@ -5613,14 +5613,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 134.4,
-     "renewable_share": 0.855,
+     "avg_intensity": 131.6,
+     "renewable_share": 0.859,
      "mix_pct": {
-      "wind": 69.3,
-      "gas": 4.4,
-      "coal": 10.0,
-      "geothermal": 10.0,
-      "biomass": 4.4,
+      "wind": 70.1,
+      "gas": 4.3,
+      "coal": 9.8,
+      "geothermal": 9.7,
+      "biomass": 4.3,
       "solar": 1.8
      }
     }
@@ -5751,13 +5751,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 546.9,
-     "renewable_share": 0.402,
+     "avg_intensity": 541.2,
+     "renewable_share": 0.408,
      "mix_pct": {
-      "coal": 59.8,
-      "hydro": 27.6,
-      "wind": 10.7,
-      "solar": 1.9
+      "coal": 59.2,
+      "hydro": 27.9,
+      "wind": 11.0,
+      "solar": 2.0
      }
     }
    ]
@@ -5887,13 +5887,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 480.3,
-     "renewable_share": 0.512,
+     "avg_intensity": 475.9,
+     "renewable_share": 0.517,
      "mix_pct": {
-      "coal": 48.8,
-      "hydro": 34.7,
-      "biomass": 13.7,
-      "solar": 2.7
+      "coal": 48.3,
+      "hydro": 35.3,
+      "biomass": 13.6,
+      "solar": 2.8
      }
     }
    ]
@@ -6023,13 +6023,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 42.0,
+     "avg_intensity": 41.5,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 37.8,
+      "hydro": 37.6,
       "wind": 38.9,
-      "biomass": 10.1,
-      "solar": 13.2
+      "biomass": 9.8,
+      "solar": 13.7
      }
     }
    ]
@@ -6151,9 +6151,9 @@
      "avg_intensity": 22.7,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 76.2,
-      "wind": 17.7,
-      "solar": 6.1
+      "hydro": 75.9,
+      "wind": 17.8,
+      "solar": 6.3
      }
     }
    ]
@@ -6283,13 +6283,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 52.0,
+     "avg_intensity": 51.4,
      "renewable_share": 1.0,
      "mix_pct": {
       "hydro": 61.6,
-      "wind": 19.5,
-      "biomass": 14.4,
-      "solar": 4.4
+      "wind": 19.7,
+      "biomass": 14.2,
+      "solar": 4.6
      }
     }
    ]
@@ -6430,14 +6430,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 43.5,
-     "renewable_share": 0.982,
+     "avg_intensity": 42.8,
+     "renewable_share": 0.983,
      "mix_pct": {
-      "wind": 58.9,
-      "hydro": 21.5,
-      "gas": 1.8,
-      "biomass": 8.3,
-      "solar": 9.5
+      "wind": 59.0,
+      "hydro": 21.4,
+      "gas": 1.7,
+      "biomass": 8.1,
+      "solar": 9.7
      }
     }
    ]
@@ -6567,13 +6567,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 48.8,
+     "avg_intensity": 47.8,
      "renewable_share": 0.974,
      "mix_pct": {
-      "wind": 74.9,
+      "wind": 75.0,
       "gas": 2.6,
-      "biomass": 9.8,
-      "solar": 12.7
+      "biomass": 9.5,
+      "solar": 13.0
      }
     }
    ]
@@ -6703,13 +6703,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 310.9,
-     "renewable_share": 0.536,
+     "avg_intensity": 305.8,
+     "renewable_share": 0.544,
      "mix_pct": {
-      "gas": 29.7,
-      "hydro": 42.5,
-      "coal": 16.7,
-      "solar": 11.0
+      "gas": 29.2,
+      "hydro": 42.8,
+      "coal": 16.4,
+      "solar": 11.6
      }
     }
    ]
@@ -6839,12 +6839,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 81.6,
-     "renewable_share": 0.906,
+     "avg_intensity": 79.8,
+     "renewable_share": 0.909,
      "mix_pct": {
-      "gas": 9.4,
-      "wind": 76.9,
-      "biomass": 11.4,
+      "gas": 9.1,
+      "wind": 77.5,
+      "biomass": 11.1,
       "solar": 2.3
      }
     }
@@ -6969,19 +6969,19 @@
      "mix_pct": {
       "wind": 47.2,
       "hydro": 28.7,
-      "biomass": 17.4,
+      "biomass": 17.5,
       "solar": 6.7
      }
     },
     {
      "month": "2027-01",
-     "avg_intensity": 49.4,
+     "avg_intensity": 48.5,
      "renewable_share": 1.0,
      "mix_pct": {
-      "wind": 57.9,
+      "wind": 58.2,
       "hydro": 17.5,
-      "biomass": 15.2,
-      "solar": 9.4
+      "biomass": 14.8,
+      "solar": 9.6
      }
     }
    ]
@@ -7122,14 +7122,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 201.3,
-     "renewable_share": 0.763,
+     "avg_intensity": 197.9,
+     "renewable_share": 0.768,
      "mix_pct": {
-      "gas": 16.4,
-      "wind": 51.7,
-      "biomass": 21.2,
-      "coal": 7.2,
-      "solar": 3.5
+      "gas": 16.2,
+      "wind": 52.5,
+      "biomass": 20.7,
+      "coal": 7.1,
+      "solar": 3.6
      }
     }
    ]
@@ -7281,15 +7281,15 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 143.3,
-     "renewable_share": 0.879,
+     "avg_intensity": 140.0,
+     "renewable_share": 0.882,
      "mix_pct": {
       "wind": 45.4,
       "hydro": 12.1,
-      "gas": 2.9,
-      "coal": 9.2,
-      "biomass": 13.6,
-      "solar": 16.8
+      "gas": 2.8,
+      "coal": 9.0,
+      "biomass": 13.1,
+      "solar": 17.6
      }
     }
    ]
@@ -7419,13 +7419,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 627.1,
-     "renewable_share": 0.312,
+     "avg_intensity": 624.0,
+     "renewable_share": 0.315,
      "mix_pct": {
-      "coal": 68.8,
-      "wind": 16.4,
-      "geothermal": 12.2,
-      "solar": 2.5
+      "coal": 68.5,
+      "wind": 16.9,
+      "geothermal": 12.0,
+      "solar": 2.6
      }
     }
    ]
@@ -7555,13 +7555,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 51.8,
+     "avg_intensity": 51.1,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 48.4,
-      "wind": 26.0,
-      "biomass": 14.2,
-      "solar": 11.3
+      "hydro": 48.3,
+      "wind": 26.1,
+      "biomass": 13.8,
+      "solar": 11.7
      }
     }
    ]
@@ -7702,14 +7702,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 322.9,
-     "renewable_share": 0.659,
+     "avg_intensity": 320.1,
+     "renewable_share": 0.662,
      "mix_pct": {
-      "coal": 34.1,
-      "wind": 31.2,
-      "geothermal": 29.2,
-      "hydro": 4.1,
-      "solar": 1.3
+      "coal": 33.8,
+      "wind": 32.0,
+      "geothermal": 28.6,
+      "hydro": 4.2,
+      "solar": 1.4
      }
     }
    ]
@@ -7839,13 +7839,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 32.1,
-     "renewable_share": 0.978,
+     "avg_intensity": 32.0,
+     "renewable_share": 0.979,
      "mix_pct": {
-      "hydro": 43.2,
-      "wind": 37.6,
-      "gas": 2.2,
-      "solar": 17.1
+      "hydro": 42.8,
+      "wind": 37.3,
+      "gas": 2.1,
+      "solar": 17.8
      }
     }
    ]
@@ -7986,14 +7986,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 51.9,
+     "avg_intensity": 51.1,
      "renewable_share": 0.98,
      "mix_pct": {
-      "hydro": 35.9,
-      "wind": 44.7,
+      "hydro": 35.8,
+      "wind": 45.0,
       "gas": 2.0,
-      "biomass": 11.3,
-      "solar": 6.1
+      "biomass": 11.0,
+      "solar": 6.2
      }
     }
    ]
@@ -8123,13 +8123,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 629.8,
-     "renewable_share": 0.307,
+     "avg_intensity": 624.1,
+     "renewable_share": 0.313,
      "mix_pct": {
-      "coal": 69.3,
-      "hydro": 14.5,
-      "wind": 14.0,
-      "solar": 2.1
+      "coal": 68.7,
+      "hydro": 14.8,
+      "wind": 14.4,
+      "solar": 2.2
      }
     }
    ]
@@ -8251,9 +8251,9 @@
      "avg_intensity": 22.8,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 74.5,
-      "wind": 18.4,
-      "solar": 7.1
+      "hydro": 74.2,
+      "wind": 18.5,
+      "solar": 7.3
      }
     }
    ]
@@ -8383,13 +8383,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 57.6,
+     "avg_intensity": 56.7,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 36.3,
-      "wind": 31.6,
-      "biomass": 17.1,
-      "solar": 15.0
+      "hydro": 36.2,
+      "wind": 31.5,
+      "biomass": 16.6,
+      "solar": 15.7
      }
     }
    ]
@@ -8519,13 +8519,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 56.8,
+     "avg_intensity": 55.8,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 29.9,
+      "hydro": 29.8,
       "wind": 37.8,
-      "biomass": 17.1,
-      "solar": 15.2
+      "biomass": 16.5,
+      "solar": 15.9
      }
     }
    ]
@@ -8655,12 +8655,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 35.3,
+     "avg_intensity": 35.0,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 70.5,
-      "wind": 21.4,
-      "biomass": 6.7,
+      "hydro": 70.4,
+      "wind": 21.7,
+      "biomass": 6.6,
       "solar": 1.4
      }
     }
@@ -8791,12 +8791,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 27.4,
+     "avg_intensity": 27.1,
      "renewable_share": 1.0,
      "mix_pct": {
-      "wind": 63.5,
-      "hydro": 28.6,
-      "biomass": 5.5,
+      "wind": 63.8,
+      "hydro": 28.5,
+      "biomass": 5.3,
       "solar": 2.5
      }
     }
@@ -8919,8 +8919,8 @@
      "avg_intensity": 23.2,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 90.4,
-      "wind": 8.0,
+      "hydro": 90.3,
+      "wind": 8.1,
       "solar": 1.6
      }
     }
@@ -9062,14 +9062,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 101.0,
-     "renewable_share": 0.888,
+     "avg_intensity": 99.3,
+     "renewable_share": 0.891,
      "mix_pct": {
-      "gas": 11.2,
+      "gas": 10.9,
       "hydro": 36.8,
-      "wind": 35.6,
-      "biomass": 14.2,
-      "solar": 2.3
+      "wind": 36.0,
+      "biomass": 13.9,
+      "solar": 2.4
      }
     }
    ]
@@ -9210,13 +9210,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 83.1,
-     "renewable_share": 0.922,
+     "avg_intensity": 81.8,
+     "renewable_share": 0.923,
      "mix_pct": {
-      "gas": 7.8,
-      "hydro": 44.9,
-      "wind": 32.2,
-      "biomass": 12.9,
+      "gas": 7.7,
+      "hydro": 45.0,
+      "wind": 32.5,
+      "biomass": 12.6,
       "solar": 2.2
      }
     }
@@ -9347,13 +9347,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 54.1,
+     "avg_intensity": 53.6,
      "renewable_share": 0.984,
      "mix_pct": {
-      "hydro": 78.8,
+      "hydro": 78.6,
       "gas": 1.6,
-      "biomass": 10.1,
-      "solar": 9.4
+      "biomass": 9.9,
+      "solar": 9.9
      }
     }
    ]
@@ -9475,9 +9475,9 @@
      "avg_intensity": 23.5,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 87.8,
-      "wind": 8.5,
-      "solar": 3.7
+      "hydro": 87.6,
+      "wind": 8.6,
+      "solar": 3.8
      }
     }
    ]
@@ -9607,12 +9607,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 33.7,
+     "avg_intensity": 33.4,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 60.1,
-      "wind": 31.2,
-      "biomass": 6.5,
+      "hydro": 60.0,
+      "wind": 31.5,
+      "biomass": 6.4,
       "solar": 2.2
      }
     }
@@ -9732,12 +9732,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 782.3,
-     "renewable_share": 0.135,
+     "avg_intensity": 778.8,
+     "renewable_share": 0.139,
      "mix_pct": {
-      "coal": 86.5,
-      "hydro": 10.1,
-      "solar": 3.4
+      "coal": 86.1,
+      "hydro": 10.4,
+      "solar": 3.5
      }
     }
    ]
@@ -9867,12 +9867,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 379.3,
-     "renewable_share": 0.59,
+     "avg_intensity": 373.3,
+     "renewable_share": 0.597,
      "mix_pct": {
-      "coal": 41.0,
-      "hydro": 25.0,
-      "wind": 31.1,
+      "coal": 40.3,
+      "hydro": 25.2,
+      "wind": 31.5,
       "solar": 3.0
      }
     }
@@ -10014,13 +10014,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 196.0,
-     "renewable_share": 0.765,
+     "avg_intensity": 191.8,
+     "renewable_share": 0.77,
      "mix_pct": {
-      "gas": 10.1,
-      "wind": 67.2,
-      "coal": 13.4,
-      "biomass": 7.9,
+      "gas": 9.9,
+      "wind": 67.9,
+      "coal": 13.1,
+      "biomass": 7.7,
       "solar": 1.4
      }
     }
@@ -10151,13 +10151,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 33.0,
+     "avg_intensity": 32.7,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 51.8,
-      "wind": 38.3,
-      "biomass": 6.5,
-      "solar": 3.3
+      "hydro": 51.7,
+      "wind": 38.6,
+      "biomass": 6.4,
+      "solar": 3.4
      }
     }
    ]
@@ -10279,8 +10279,8 @@
      "avg_intensity": 22.8,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 86.0,
-      "wind": 11.9,
+      "hydro": 85.8,
+      "wind": 12.1,
       "solar": 2.1
      }
     }
@@ -10403,8 +10403,8 @@
      "avg_intensity": 23.4,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 88.4,
-      "wind": 8.4,
+      "hydro": 88.3,
+      "wind": 8.5,
       "solar": 3.2
      }
     }
@@ -10546,14 +10546,14 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 57.3,
-     "renewable_share": 0.988,
+     "avg_intensity": 56.4,
+     "renewable_share": 0.989,
      "mix_pct": {
-      "wind": 51.3,
-      "geothermal": 24.4,
-      "biomass": 14.4,
-      "gas": 1.2,
-      "solar": 8.7
+      "wind": 52.1,
+      "geothermal": 23.7,
+      "biomass": 14.1,
+      "gas": 1.1,
+      "solar": 8.9
      }
     }
    ]
@@ -10686,10 +10686,10 @@
      "avg_intensity": 25.3,
      "renewable_share": 1.0,
      "mix_pct": {
-      "hydro": 48.6,
-      "wind": 23.4,
-      "geothermal": 14.4,
-      "solar": 13.6
+      "hydro": 48.4,
+      "wind": 23.5,
+      "geothermal": 13.9,
+      "solar": 14.2
      }
     }
    ]
@@ -10819,12 +10819,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 53.4,
-     "renewable_share": 0.964,
+     "avg_intensity": 52.3,
+     "renewable_share": 0.965,
      "mix_pct": {
-      "wind": 83.1,
-      "gas": 3.6,
-      "biomass": 11.2,
+      "wind": 83.5,
+      "gas": 3.5,
+      "biomass": 10.9,
       "solar": 2.1
      }
     }
@@ -10955,13 +10955,13 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 48.9,
+     "avg_intensity": 48.1,
      "renewable_share": 1.0,
      "mix_pct": {
-      "wind": 56.8,
-      "hydro": 19.3,
-      "biomass": 15.0,
-      "solar": 9.0
+      "wind": 57.1,
+      "hydro": 19.2,
+      "biomass": 14.5,
+      "solar": 9.1
      }
     }
    ]
@@ -11091,12 +11091,12 @@
     },
     {
      "month": "2027-01",
-     "avg_intensity": 790.4,
-     "renewable_share": 0.124,
+     "avg_intensity": 787.3,
+     "renewable_share": 0.128,
      "mix_pct": {
-      "coal": 87.6,
-      "hydro": 5.1,
-      "wind": 6.6,
+      "coal": 87.2,
+      "hydro": 5.3,
+      "wind": 6.8,
       "solar": 0.7
      }
     }
